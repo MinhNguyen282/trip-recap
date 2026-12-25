@@ -1,0 +1,10 @@
+node_modules
+dist
+out
+.tiles
+.DS_Store
+.env
+*.fit
+public/maplibre-gl-*.mjs
+public/*.mp3
+public/*.m4a
